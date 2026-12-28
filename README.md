@@ -13,13 +13,13 @@
 - ```addtotals```
 - ```trendline```
 
-<p>An easy way to visualize of data is utilizing the <b>Reporting</b> function in a field. Clicking on a reporting option automatically appends the appropriate SPL command and field to the search.</p>
+<p>An easy way to visualize data is by utilizing the <b>Reporting</b> function in a field. Clicking on a reporting option automatically appends the appropriate SPL command and field to the search.</p>
 <img src="https://i.imgur.com/dQm0hyj.png" height="80%" width="80%" alt="Quick Reporting"/>
 
-<p>For example, notice how ```timechart avg(bytes)``` is appended to the end of a search automatically.</p>
+<p>For example, notice how <code>timechart avg(bytes)</code> is appended to the end of a search automatically.</p>
 <img src="https://i.imgur.com/jaaG07Q.png" height="80%" width="80%" alt="Appended Search"/>
 
-<p>Now, I created my own search that is suitable for a SOC environment and here's how I breakdown the search for clarity.</p>
+<p>Now, I created my own search that is suitable for a SOC environment, and here's how I break down the search for clarity.</p>
 
 ```
 index=security signature="Failed password"
@@ -45,13 +45,13 @@ index=security signature="Failed password"
 - I can adjust the type of chart/table/map I use by selecting this Chart dropdown.
 <img src="https://i.imgur.com/bpgRudO.png" height="80%" width="80%" alt="Chart Options"/>
 
-- I can adjust the format of the visual to make it easier to read as well as adjust the X/Y axis.
+- I can adjust the format of the visual to make it easier to read as well as adjust the X/Y axes.
 <img src="https://i.imgur.com/bGhDEKL.png" height="80%" width="80%" alt="Format Options"/>
 
-- I can adjust the Trellis layout of the visual which will allow me to split up a chart if the information that is present is coming from multiple sources like hosts.
+- I can adjust the Trellis layout of the visual, which will allow me to split up a chart if the information that is present is coming from multiple sources like hosts.
 <img src="https://i.imgur.com/cgOHhce.png" height="80%" width="80%" alt="Trellis Options"/>
 
-<p>Once I have adjusted all my visuals, I can save them to a dashboard. I just simply click the "Save As" button and fill out the finishing fields from there. Here is what the dashboard looks like. Again, I am using mock information to concoct these visuals.</p>
+<p>Once I have adjusted all my visuals, I can save them to a dashboard. I simply click the "Save As" button and fill out the finishing fields from there. Here is what the dashboard looks like. Again, I am using mock information to concoct these visuals.</p>
 <img src="https://i.imgur.com/Bp2yEWN.png" height="80%" width="80%" alt="Splunk Dashboard"/>
 
 <h2>Conclusion</h2>
